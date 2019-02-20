@@ -36,6 +36,8 @@ This service utilizes 12 beans
 This service utilizes one controller.
 ## Reports Controller
 This controller contains the mappings that will be utilized by the UI.
+*/email: accepts a request parameter of an email and returns a JSON list with all emails that match the parameter.
+*/data: accepts a request parameter of weeks and an optional email. it returns a JSON list of the five reporting metrics. If the email is passed in it returns the metrics for that specific screener if not it returns the metrics for all screeners.
 ## DAOs
 This service utilizes nine data access objects.
 The DAOs include:
